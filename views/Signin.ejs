@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sign In - Sender</title>
+    <link rel="shortcut icon" href="../public/source/Logo/FavIcon.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="singin.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- Link to Highlight.js -->
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/javascript.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/python.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/cpp.min.js"></script>
+    <script src="https://kit.fontawesome.com/bbaaeddac5.js" crossorigin="anonymous"></script>
+</head>
+<body class="d-flex">
+    <div id="loader" class="loader-container">
+        <div class="spinner">
+            <img src="https://res.cloudinary.com/drtdhohen/image/upload/q_auto/f_auto/SENDERBOT_vz7xkc?_a=BAMAK+Rg0" width="100%">
+        </div>
+    </div>
+
+    <% if(Err && Err !== null) {%>
+        <% if(newUser && newUser == 1) { %>
+            <div class="popMessage goodMess">
+                <span><%= Err %></span>
+            </div>
+        <% } else {%>
+            <div class="popMessage error">
+                <span><%= Err %></span>
+            </div>
+        <% } %>
+    <% } %>
+    <div class="container d-flex">
+        <div class="content">
+            <div class="options">
+                <ul>
+                    <li id="active" class="d-flex" onclick="shiftWay(1)">Sign In</li>
+                    <li class="d-flex" onclick="shiftWay(2)">Sign Up</li>
+                </ul>
+            </div>
+            <div class="WaysToIn">
+            </div> 
+        </div>
+    </div>
+    <script src="signin.js"></script>
+</body>
+</html>
